@@ -1,0 +1,45 @@
+<section>
+    <h2>Detalle de la reserva</h2>
+
+    <article>
+        <h3>Reserva #<%= reserva._id %></h3>
+
+        <p>
+            <strong>Estudiante:</strong>
+            <%= reserva.estudiante %>
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            <%= reserva.email %>
+        </p>
+
+        <p>
+            <strong>Sala:</strong>
+            <%= reserva.sala %>
+        </p>
+
+        <p>
+            <strong>Fecha:</strong>
+            <%= reserva.fecha %>
+        </p>
+
+        <p>
+            <strong>Turno:</strong>
+            <%= reserva.turno %>
+        </p>
+
+        <p>
+            <strong>Personas:</strong>
+            <%= reserva.personas %>
+        </p>
+
+        <p>
+            <strong>Estado:</strong>
+            <%= reserva.estado %>
+        </p>
+    </article>
+
+    <a href="/reservas/<%= reserva._id %>/editar">Editar reserva</a>
+    <a href="/reservas">Volver a reservas</a>
+</section>
